@@ -1,7 +1,4 @@
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
@@ -37,4 +34,21 @@ build/
 ### Mac OS ###
 .DS_Store
 
-软件开发规划草案.docx
+### Python ###
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+### 求解器中间结果（体积大，勿入库） ###
+out/
+results/
+*.frd
+*.vtk
+*.npz
+*.log
+
+### Windows / JVM ###
+Thumbs.db
+desktop.ini
+hs_err_pid*.log
