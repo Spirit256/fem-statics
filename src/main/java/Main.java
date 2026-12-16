@@ -150,7 +150,7 @@ class Main {
             K[j] = temp1;
             double temp2 = FL[maxIndex];
             FL[maxIndex] = FL[j];
-            FL[maxIndex] = temp2;
+            FL[j] = temp2;
             for (int i = j + 1; i < n; i++) {
                 // 浮点数判零必须使用绝对值判断范围，不能直接与 0 比较，以避免截断误差的影响
                 if (Math.abs(K[i][j]) < 1e-12) {
